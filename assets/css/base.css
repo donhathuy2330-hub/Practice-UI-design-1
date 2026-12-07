@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+:root {
+  --text-color: #627294;
+  --color-blue: #103178;
+  --color-yellow: #FFC800;
+}
+
+body {
+  font-family: "Inria Serif", serif;
+  color: var(--text-color);
+  font-size: 17.6px;
+}
+    .container{
+    width: 100%;
+    max-width: 1200px;
+    margin-left:auto ;
+    margin-right:auto ;
+    }
+a{
+  text-decoration: none;
+  color: inherit;
+}
+/* Khi màn hình rộng 1024px trở xuống */
+@media (max-width: 1024px) {
+    .header_main .inner-wrap,
+    .footer .inner-wrap ul,
+    .last .inner-wrap,
+    .section6 .products {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .section6 .products > li {
+        flex: 1 1 180px;
+    }
+}
+
+/* Khi màn hình rộng 768px trở xuống */
+@media (max-width: 768px) {
+    .section1 .inner-wrap,
+    .section2 .inner-wrap,
+    .section10 .inner-wrap {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .section1 .left-section1,
+    .section1 .right-section1,
+    .section2 .inner-wrap > div,
+    .section10 .left-section10,
+    .section10 .right-section10 {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .section1 .inner-wrap {
+        padding: 32px 16px;
+    }
+
+    .section1 .left-section1 .title {
+        font-size: 36px;
+    }
+
+    .section1 .right-section1 .inner-mask .inner-sale {
+        right: 12px;
+        padding: 12px 16px;
+    }
+
+    .section10 .right-section10 iframe {
+        box-sizing: border-box;
+    }
+}
